@@ -1,0 +1,3 @@
+d:
+cd D:\! PGR2_UPDATED\pgr2_updated
+npm run dev

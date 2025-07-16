@@ -1,0 +1,43 @@
+// 10-july-25
+
+/
+├── app/
+│   └── api/
+│       └── auth/
+│           ├── complete-verification/
+│           ├── login/
+│           └── register/
+├── components/
+│   ├── auth/
+│   │   ├── LoginForm.tsx
+│   │   ├── RegisterForm.tsx
+│   │   └── AuthButton.tsx
+│   └── ui/
+│       ├── Button.tsx
+│       ├── Modal.tsx
+│       ├── DropdownMenu.tsx
+│       └── InputField.tsx
+├── contexts/
+│   ├── AuthContext.tsx
+│   ├── UserContext.tsx
+│   └── ThemeContext.tsx
+├── lib/
+│   └── hooks/
+│       ├── useAuth.ts
+│       ├── useColor.ts
+│       ├── useWindowSize.ts
+│       └── useTheme.ts
+├── public/
+│   ├── logo.png
+│   ├── favicon.ico
+│   └── fonts/
+│       └── custom-font.woff
+├── styles/
+│   ├── global.css
+│   ├── theme.css
+│   └── utilities.css
+├── types/
+│   ├── auth.d.ts
+│   ├── user.d.ts
+│   └── utils.d.ts
+└── README.md
